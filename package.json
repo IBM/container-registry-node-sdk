@@ -34,7 +34,7 @@
     "@types/node": "^18.19.45",
     "axios": "1.20.0",
     "braces": "^3.0.3",
-    "cross-spawn": "^7.0.5",
+    "cross-spawn": "^8.0.0",
     "extend": "^3.0.2",
     "ibm-cloud-sdk-core": "^5.4.19",
     "retry-axios": "^4.0.0"
